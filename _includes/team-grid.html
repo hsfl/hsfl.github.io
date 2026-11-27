@@ -1,0 +1,18 @@
+{%- comment -%}
+  Team sections on the About page. Sections and their order come from _data/team_sections.yml;
+  people come from the _team/ collection (one Markdown file per person), sorted by "order".
+{%- endcomment -%}
+{%- for sec in site.data.team_sections %}
+<section id="{{ sec.id }}" class="hsfl-team-section{% if sec.extra_class %} {{ sec.extra_class }}{% endif %} hsfl-team-section--{{ sec.id }}" aria-labelledby="hsfl-{{ sec.id }}-title">
+  <div class="hsfl-team-section__head">{% if sec.kicker %}<p class="hsfl-kicker">{{ sec.kicker }}</p>{% endif %}<h2 id="hsfl-{{ sec.id }}-title">{{ sec.title }}</h2></div>
+  {%- assign people = site.team | where: "section", sec.id | sort: "order" -%}
+  {%- assign rows = people | group_by: "row" | sort: "name" -%}
+  {%- for row in rows %}
+  <ul class="amoteam-tiles hsfl-team-grid">
+    {%- for person in row.items %}
+{% include team-tile.html person=person %}
+    {%- endfor %}
+  </ul>
+  {%- endfor %}
+</section>
+{% endfor -%}

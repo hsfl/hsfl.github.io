@@ -1,0 +1,42 @@
+# Jekyll configuration for the HSFL website.
+# GitHub Pages builds this automatically; locally run `bundle exec jekyll serve`.
+#
+# Most pages are still hand-written HTML with no front matter, so Jekyll copies them
+# unchanged. Pages that start with front matter (--- ... ---) go through Jekyll.
+
+title: "Hawaiʻi Space Flight Laboratory"
+url: "https://www.hsfl.hawaii.edu"
+baseurl: ""
+
+# Team members: one Markdown file per person in _team/, published at /about/team/<file-name>/
+collections:
+  team:
+    output: true
+    permalink: /about/team/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: team
+    values:
+      layout: profile
+      row: 1
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  smart_quotes: ["apos", "apos", "quot", "quot"]
+
+# Files starting with "_" are skipped unless listed here.
+include:
+  - _redirects
+  - _headers
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .claude
+  - .jekyll-cache
