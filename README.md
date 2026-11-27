@@ -27,6 +27,13 @@ parent's `images/` folder, or in `assets/images/`.
 
 ## Editing
 
+- Site-wide styles live in three shared stylesheets that every page links:
+  - `assets/css/hsfl-site.css`: the HSFL layout and components (team grid, profiles, hero, cards).
+  - `assets/css/theme-fonts.css`: theme fonts and colors.
+  - `assets/css/wp-global-styles.css`: WordPress block defaults.
+
+  Change styles in these files, not inside individual pages. The small `<style>` blocks left in
+  some pages hold rules for that page only.
 - Change text by editing the page's `index.html` in any text editor.
 - Add a picture: put it in the page's `images/` folder and reference it relatively, e.g.
   `<img src="images/photo.jpg" alt="...">`.

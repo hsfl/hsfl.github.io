@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Electrical engineering illustration: a circuit board driving an electromagnetic sensor coil that detects a buried object">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#17325b"/>
+      <stop offset="1" stop-color="#0a1628"/>
+    </radialGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a2a22"/>
+      <stop offset="1" stop-color="#1c1411"/>
+    </linearGradient>
+    <linearGradient id="chip" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2a3a55"/>
+      <stop offset="1" stop-color="#121c2e"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <!-- PCB traces -->
+  <g fill="none" stroke="#f4a259" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity=".85">
+    <path d="M170 92H112l-22-22H44"/>
+    <path d="M170 108H120l-14 14H52"/>
+    <path d="M230 92h58l22-22h46"/>
+    <path d="M230 108h50l14 14h52"/>
+    <path d="M186 76V48l-16-16"/>
+    <path d="M214 76V40"/>
+    <path d="M200 124v44"/>
+    <path d="M186 124v20l-30 30H96"/>
+    <path d="M214 124v20l30 30h60"/>
+  </g>
+  <g fill="#0a1628" stroke="#f4a259" stroke-width="2">
+    <circle cx="44" cy="70" r="4"/><circle cx="52" cy="122" r="4"/><circle cx="356" cy="70" r="4"/>
+    <circle cx="346" cy="122" r="4"/><circle cx="170" cy="32" r="4"/><circle cx="214" cy="40" r="4"/>
+    <circle cx="96" cy="174" r="4"/><circle cx="304" cy="174" r="4"/>
+  </g>
+  <!-- chip -->
+  <g>
+    <g stroke="#c9d3e3" stroke-width="2">
+      <path d="M178 76v-6M190 76v-6M202 76v-6M214 76v-6M222 76v-6"/>
+      <path d="M178 124v6M190 124v6M202 124v6M214 124v6M222 124v6"/>
+      <path d="M170 84h-6M170 96h-6M170 108h-6M170 116h-6"/>
+      <path d="M230 84h6M230 96h6M230 108h6M230 116h6"/>
+    </g>
+    <rect x="170" y="76" width="60" height="48" rx="4" fill="url(#chip)" stroke="#c9d3e3" stroke-width="1.5"/>
+    <circle cx="179" cy="85" r="2.5" fill="#c9d3e3"/>
+    <text x="200" y="105" fill="#f46455" font-family="Menlo, Consolas, monospace" font-size="11" font-weight="700" text-anchor="middle">EM-DAQ</text>
+  </g>
+  <!-- sensor coil -->
+  <g>
+    <ellipse cx="200" cy="196" rx="70" ry="16" fill="none" stroke="#c9d6ea" stroke-width="2.5"/>
+    <ellipse cx="200" cy="192" rx="62" ry="13" fill="none" stroke="#c9d6ea" stroke-width="1.5" opacity=".6"/>
+    <ellipse cx="200" cy="200" rx="62" ry="13" fill="none" stroke="#c9d6ea" stroke-width="1.5" opacity=".6"/>
+  </g>
+  <!-- EM field rings -->
+  <g fill="none" stroke="#f46455" stroke-width="2" filter="url(#glow)">
+    <path d="M110 238q90 34 180 0" opacity=".9"/>
+    <path d="M86 262q114 42 228 0" opacity=".65"/>
+    <path d="M62 288q138 50 276 0" opacity=".4"/>
+  </g>
+  <!-- ground -->
+  <path d="M0 270q100 -10 200 0t200 0V400H0z" fill="url(#ground)"/>
+  <g fill="#5a4436" opacity=".7">
+    <circle cx="40" cy="300" r="3"/><circle cx="90" cy="340" r="2"/><circle cx="330" cy="310" r="3"/>
+    <circle cx="370" cy="350" r="2"/><circle cx="140" cy="378" r="2.5"/><circle cx="270" cy="382" r="2"/>
+  </g>
+  <!-- buried object -->
+  <g transform="translate(200 322) rotate(-12)">
+    <ellipse cx="0" cy="0" rx="34" ry="11" fill="none" stroke="#ffc857" stroke-width="2" stroke-dasharray="4 4" opacity=".7"/>
+    <path d="M-26 -6h36a14 6 0 0 1 0 12h-36z" fill="#6c7380" stroke="#c9d3e3" stroke-width="1.2"/>
+    <path d="M-26 -6l-8 -4v20l8 -4" fill="#4f5560" stroke="#c9d3e3" stroke-width="1.2"/>
+  </g>
+  <rect x="0" y="356" width="400" height="44" fill="#0a1628" opacity=".55"/>
+  <text x="200" y="378" fill="#c9d6ea" font-family="Roboto, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="4" text-anchor="middle">ELECTRICAL ENGINEERING</text>
+  <rect x="176" y="387" width="48" height="3" fill="#f46455"/>
+</svg>

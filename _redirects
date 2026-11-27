@@ -44,7 +44,7 @@
 /amo-team/lance-yoneshige/  /about/team/lance-yoneshige/  301
 /amo-team/luke-clements/  /about/team/luke-clements/  301
 /amo-team/luke-flynn/  /about/team/luke-flynn/  301
-/amo-team/marcia-rei-nii-2/  /about/team/marcia-rei-nii-2/  301
+/amo-team/marcia-rei-nii-2/  /about/team/marcia-rei-nii/  301
 /amo-team/marcia-rei-nii/  /about/team/marcia-rei-nii/  301
 /amo-team/michael-mori/  /about/team/michael-mori/  301
 /amo-team/miguel-nunes/  /about/team/miguel-nunes/  301
@@ -154,7 +154,7 @@
 /team/lance-yoneshige/  /about/team/lance-yoneshige/  301
 /team/luke-clements/  /about/team/luke-clements/  301
 /team/luke-flynn/  /about/team/luke-flynn/  301
-/team/marcia-rei-nii-2/  /about/team/marcia-rei-nii-2/  301
+/team/marcia-rei-nii-2/  /about/team/marcia-rei-nii/  301
 /team/marcia-rei-nii/  /about/team/marcia-rei-nii/  301
 /team/michael-mori/  /about/team/michael-mori/  301
 /team/miguel-nunes/  /about/team/miguel-nunes/  301
@@ -219,7 +219,7 @@
 /mission-operations-center/*  /facilities/mission-operations-center/:splat  301
 /outreach/student-projects/*  /education/student-projects/:splat  301
 /amo-team/gabriel-guerrero/*  /about/team/gabriel-guerrero/:splat  301
-/amo-team/marcia-rei-nii-2/*  /about/team/marcia-rei-nii-2/:splat  301
+/amo-team/marcia-rei-nii-2/*  /about/team/marcia-rei-nii/  301
 /amo-team/samantha-mallari/*  /about/team/samantha-mallari/:splat  301
 /amo-team/william-bill-doi/*  /about/team/william-bill-doi/:splat  301
 /planetary-surface-robots/*  /projects/planetary-surface-robots/:splat  301
@@ -276,3 +276,4 @@
 /team/*  /about/team/:splat  301
 /adcs/*  /facilities/adcs/:splat  301
 /c3m/*  /projects/c3m/:splat  301
+/about/team/marcia-rei-nii-2/  /about/team/marcia-rei-nii/  301
