@@ -4,7 +4,7 @@ section: undergraduate-students
 order: 30
 roles:
   - "Mechanical Engineer, C3M team"
-photo: "assets/images/jaycee.jpg"
+photo: "jaycee-hasegawa.jpg"
 projects:
   - name: "C3M"
     url: "../../../projects/c3m/"

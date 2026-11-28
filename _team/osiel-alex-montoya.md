@@ -4,7 +4,7 @@ section: alumni
 order: 40
 roles:
   - "Flight Software Engineer; M.S. Electrical Engineering"
-photo: "about/images/20240206_142607-scaled-e1707268464739-800x1086.jpg"
+photo: "osiel-alex-montoya.jpg"
 papers:
   - "M. Nunes, E. Chee, O. Montoya, W. Edmonson, S. Ginoza, E. Pilger (2025). \"An Evaluation of Flight Software Platforms for Small Satellite Missions,\" <em>Proc. SPIE 13546, Small Satellites Systems and Services Symposium (4S 2024)</em>. <a href=\"https://doi.org/10.1117/12.3062481\">https://doi.org/10.1117/12.3062481</a>"
 ---

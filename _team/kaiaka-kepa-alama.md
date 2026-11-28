@@ -4,7 +4,7 @@ section: alumni
 order: 100
 roles:
   - "Student Researcher, RoSE Lab"
-photo: "projects/planetary-surface-robots/images/Kaika-Kepalama-640x640.jpg"
+photo: "kaiaka-kepa-alama.jpg"
 projects:
   - name: "Planetary Surface Robots (RoSE Lab)"
     url: "../../../projects/planetary-surface-robots/"

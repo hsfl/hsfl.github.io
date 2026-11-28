@@ -4,7 +4,7 @@ section: affiliate-faculty
 order: 20
 roles:
   - "Planetary Scientist and Professor, HIGP; HyTI Co-Investigator and Instrument Lead; C3M Co-Investigator and Science Lead"
-photo: "about/images/paul-lucey.jpg"
+photo: "paul-lucey.jpg"
 projects:
   - name: "HyTI"
     url: "../../../missions/hyti/"

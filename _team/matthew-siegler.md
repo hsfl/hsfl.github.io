@@ -6,7 +6,7 @@ roles:
   - "Associate Researcher, Hawaiʻi Institute of Geophysics and Planetology (HIGP)"
   - "Principal Investigator, L-MAPS"
 subtitle: "Associate Researcher, HIGP; L-MAPS Principal Investigator"
-photo: "about/images/matthew-siegler.jpg"
+photo: "matthew-siegler.jpg"
 projects:
   - name: "L-MAPS"
     url: "../../../missions/l-maps/"

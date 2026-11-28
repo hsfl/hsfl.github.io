@@ -4,7 +4,7 @@ section: staff
 order: 60
 roles:
   - "Satellite Software Engineer"
-photo: "assets/images/IMG_8888-640x640.jpg"
+photo: "samantha-mallari.jpg"
 papers:
   - "M. Nunes, N. Thompson, J. Sim, S. Mallari, D. Sarsozo Jr., J. Huang, J. Hasegawa, P. Lucey (2026). \"Demonstration of a Low-Cost LWIR CubeSat Sensor Architecture for Distributed Thermal Space Domain Awareness,\" <em>Advanced Maui Optical and Space Surveillance Technologies (AMOS) Conference, #26421</em>. <a href=\"https://doi.org/10.64861/NYOP7944\">https://doi.org/10.64861/NYOP7944</a>"
   - "S. Mallari, D. Sarsozo, M. Nunes (2026). \"Software-Defined SNACK Protocol for Reliable High-Throughput Data Transfer on MTU-Constrained Low-Cost UHF Radios,\" <em>Advanced Maui Optical and Space Surveillance Technologies (AMOS) Conference</em>."

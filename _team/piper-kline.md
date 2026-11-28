@@ -5,7 +5,7 @@ order: 20
 roles:
   - "Ph.D. student; Neutron-2 Mission Lead; ADCS Engineer; Graduate Researcher"
 subtitle: "Ph.D. student; Mechanical and ADCS Engineer; Neutron-2 Mission Lead;"
-photo: "assets/images/Piper-Kline-scaled-e1659558168762-640x640.jpg"
+photo: "piper-kline.jpg"
 papers:
   - "M. Nunes, P. Kline, I. Rashed, P. Englert, W. Edmonson (2026). \"Neutron-3: A Distributed CubeSat Swarm for Three-Dimensional Radiation Field Reconstruction in Cislunar Space,\" <em>Advanced Maui Optical and Space Surveillance Technologies (AMOS) Conference, #26408</em>. <a href=\"https://amostech.com/TechnicalPapers/2026/Poster/Nunes1.pdf\">https://amostech.com/TechnicalPapers/2026/Poster/Nunes1.pdf</a>"
   - "M. Nunes, P. Kline (2026). \"Demonstrating a Model-Based Systems Engineering Methodology for Small Satellites,\" <em>40th Annual AIAA/USU Conference on Small Satellites, SSC26-P1-61</em>."

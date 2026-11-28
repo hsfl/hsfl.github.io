@@ -8,11 +8,15 @@ title: "Hawaiʻi Space Flight Laboratory"
 url: "https://www.hsfl.hawaii.edu"
 baseurl: ""
 
+# News: one Markdown file per article in _posts/, named YYYY-MM-DD-title.md and published at
+# /news/YYYY/MM/DD/title/ (see defaults below).
+
 # Team members: one Markdown file per person in _team/, published at /about/team/<file-name>/
+# Photos in _team/assets/ are published at /about/team/assets/.
 collections:
   team:
     output: true
-    permalink: /about/team/:name/
+    permalink: /about/team/:path/
 
 defaults:
   - scope:
@@ -21,6 +25,12 @@ defaults:
     values:
       layout: profile
       row: 1
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      permalink: /news/:year/:month/:day/:title/
 
 markdown: kramdown
 kramdown:

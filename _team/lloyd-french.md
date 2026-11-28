@@ -6,7 +6,7 @@ roles:
   - "Co-founder and Mission Manager, Hawaiʻi Space Flight Laboratory"
   - "In memoriam"
 subtitle: "Co-founder and Mission Manager, HSFL"
-photo: "about/images/lloyd-french.jpg"
+photo: "lloyd-french.jpg"
 projects:
   - name: "HiakaSat"
     url: "../../../missions/hawaiisat-1/"

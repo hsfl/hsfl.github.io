@@ -4,7 +4,7 @@ section: alumni
 order: 160
 roles:
   - "Student Researcher, RoSE Lab"
-photo: "assets/images/Bret-Witt.jpg"
+photo: "bret-witt-jr.jpg"
 projects:
   - name: "Planetary Surface Robots (RoSE Lab)"
     url: "../../../projects/planetary-surface-robots/"

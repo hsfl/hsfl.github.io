@@ -4,7 +4,7 @@ section: former-staff
 order: 50
 roles:
   - "Avionics Engineer"
-photo: "about/team/isaac-rodrigues/images/IRodrigues-800x837.jpg"
+photo: "isaac-rodrigues.jpg"
 projects:
   - name: "Neutron-1"
     url: "../../../missions/neutron-1/"

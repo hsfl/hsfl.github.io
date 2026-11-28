@@ -302,7 +302,7 @@ jQuery.uiBackCompat = true;
   {%- assign section = site.data.team_sections | where: "id", page.section | first %}
   <section class="hsfl-profile__hero hsfl-bleed">
     <div class="hsfl-profile__hero-inner">
-      <div class="hsfl-profile__photo">{% if page.photo %}<img src="{% if page.photo contains '://' %}{{ page.photo }}{% else %}../../../{{ page.photo }}{% endif %}" alt="{{ page.photo_alt | default: page.name }}">{% else %}<span class="hsfl-no-photo" aria-hidden="true"></span>{% endif %}</div>
+      <div class="hsfl-profile__photo">{% if page.photo %}<img src="{% if page.photo contains '://' %}{{ page.photo }}{% elsif page.photo contains '/' %}../../../{{ page.photo }}{% else %}../assets/{{ page.photo }}{% endif %}" alt="{{ page.photo_alt | default: page.name }}">{% else %}<span class="hsfl-no-photo" aria-hidden="true"></span>{% endif %}</div>
       <div class="hsfl-profile__heading">
         <p class="hsfl-kicker"><a href="../../#{{ section.id }}">{{ section.title }}</a></p>
         <h1>{{ page.name }}</h1>

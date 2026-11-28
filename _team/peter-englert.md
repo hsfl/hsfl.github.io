@@ -7,7 +7,7 @@ roles:
   - "Principal Investigator, Neutron-1"
   - "Associate Director for Internships and Space Science, Hawaiʻi Space Grant Consortium"
 subtitle: "Professor, HIGP; Neutron-1 Principal Investigator"
-photo: "about/images/peter-englert.jpg"
+photo: "peter-englert.jpg"
 projects:
   - name: "Neutron-1"
     url: "../../../missions/neutron-1/"

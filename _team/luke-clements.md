@@ -4,7 +4,7 @@ section: former-staff
 order: 70
 roles:
   - "Lead Software Engineer, Artemis CubeSat Kit"
-photo: "about/team/luke-clements/images/Lukey-Boy.jpg"
+photo: "luke-clements.jpg"
 projects:
   - name: "Artemis CubeSat Kit"
     url: "../../../projects/artemis-cubesat-kit/"

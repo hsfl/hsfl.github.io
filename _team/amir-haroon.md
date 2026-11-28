@@ -6,7 +6,7 @@ roles:
   - "Head, Hawaiʻi Electromagnetic Geophysics Laboratory (HEMGL)"
   - "Hawaiʻi Institute of Geophysics and Planetology (HIGP)"
 subtitle: "Head, Hawaiʻi Electromagnetic Geophysics Laboratory (HEMGL), HIGP"
-photo: "about/images/amir-haroon.jpg"
+photo: "amir-haroon.jpg"
 projects:
   - name: "UXO detection in volcanic soils"
     url: "https://hem-geophysics.com/projects/"

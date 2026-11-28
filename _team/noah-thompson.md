@@ -4,7 +4,7 @@ section: graduate-students
 order: 10
 roles:
   - "M.S. student, Mechanical Engineering; Mechanical Engineer; C3M Project Lead; Graduate Researcher"
-photo: "assets/images/noah.jpg"
+photo: "noah-thompson.jpg"
 papers:
   - "M. Nunes, N. Thompson, J. Sim, S. Mallari, D. Sarsozo Jr., J. Huang, J. Hasegawa, P. Lucey (2026). \"Demonstration of a Low-Cost LWIR CubeSat Sensor Architecture for Distributed Thermal Space Domain Awareness,\" <em>Advanced Maui Optical and Space Surveillance Technologies (AMOS) Conference, #26421</em>. <a href=\"https://doi.org/10.64861/NYOP7944\">https://doi.org/10.64861/NYOP7944</a>"
   - "M. Nunes, P. Lucey, N. Thompson, J. Sim, S. Mallari, D. Sarsozo Jr., J. Huang, J. Hasegawa, M. Murillo (2026). \"CubeSats for Climate Change Monitoring (C3M): Demonstrating Interferometric IR Payloads Scalable to Constellations,\" <em>40th Annual AIAA/USU Conference on Small Satellites, SSC26-P2-24</em>. <a href=\"https://doi.org/10.26077/xkwn-ck32\">https://doi.org/10.26077/xkwn-ck32</a>"

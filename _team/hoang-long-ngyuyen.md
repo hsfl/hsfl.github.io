@@ -4,7 +4,7 @@ section: alumni
 order: 130
 roles:
   - "Student Researcher, RoSE Lab"
-photo: "assets/images/Noah-Long.jpg"
+photo: "hoang-long-ngyuyen.jpg"
 projects:
   - name: "Planetary Surface Robots (RoSE Lab)"
     url: "../../../projects/planetary-surface-robots/"

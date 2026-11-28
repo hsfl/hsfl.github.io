@@ -7,7 +7,7 @@
                 <div class="amoteam-member-name amoteam-member-info__item">{{ p.tile_name | default: p.name }}</div>
                 <div class="amoteam-member-subtitle amoteam-member-info__item">{{ p.subtitle | default: p.roles | join: "; " }}</div>
               </div>
-              <div class="amoteam-member-img-wrap">{% if img %}<img class="amoteam-member-img" src="{% if img contains '://' %}{{ img }}{% else %}../{{ img }}{% endif %}" alt="{{ p.tile_alt | default: p.name }}" loading="lazy">{% else %}<span class="hsfl-no-photo" aria-hidden="true"></span>{% endif %}</div>
+              <div class="amoteam-member-img-wrap">{% if img %}<img class="amoteam-member-img" src="{% if img contains '://' %}{{ img }}{% elsif img contains '/' %}../{{ img }}{% else %}team/assets/{{ img }}{% endif %}" alt="{{ p.tile_alt | default: p.name }}" loading="lazy">{% else %}<span class="hsfl-no-photo" aria-hidden="true"></span>{% endif %}</div>
             </div>
           </a>
         </li>

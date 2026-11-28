@@ -4,7 +4,7 @@ section: former-staff
 order: 40
 roles:
   - "Assistant Researcher; Aerospace Engineer"
-photo: "about/images/frances-zhu-square.jpg"
+photo: "frances-zhu.jpg"
 now_heading: "Where she is now"
 now: "Frankie is now an Assistant Professor of Mechanical Engineering at the [Colorado School of Mines](https://mechanical.mines.edu/project/zhu-frankie/){:target=\"_blank\" rel=\"noopener\"}, where her research spans dynamics and controls, robotics, machine learning and space exploration."
 projects:

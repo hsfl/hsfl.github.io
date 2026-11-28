@@ -7,7 +7,7 @@ roles:
   - "Principal Investigator, HyTI"
   - "Interim Director, Hawaiʻi Space Grant Consortium"
 subtitle: "Vice Provost for Research and Scholarship; HyTI Principal Investigator"
-photo: "about/images/robert-wright.jpg"
+photo: "robert-wright.jpg"
 projects:
   - name: "HyTI"
     url: "../../../missions/hyti/"

@@ -4,7 +4,7 @@ section: former-staff
 order: 60
 roles:
   - "Procurement Specialist"
-photo: "about/team/william-bill-doi/images/BDoi-800x803.jpg"
+photo: "william-bill-doi.jpg"
 projects:
   - name: "HawaiʻiSat-1"
     url: "../../../missions/hawaiisat-1/"

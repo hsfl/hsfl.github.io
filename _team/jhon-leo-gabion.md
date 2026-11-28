@@ -5,7 +5,7 @@ order: 50
 roles:
   - "Electrical Engineer, Hawaiʻi Space Flight Laboratory"
 subtitle: "Electrical Engineer"
-photo: "about/images/jhon-leo-gabion-figure.svg"
+photo: "jhon-leo-gabion.svg"
 photo_alt: "Illustration for Jhon Leo Gabion"
 tile_alt: "Illustration for Jhon Leo Gabion"
 projects:

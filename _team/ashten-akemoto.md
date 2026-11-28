@@ -4,7 +4,7 @@ section: alumni
 order: 70
 roles:
   - "Student Researcher, RoSE Lab"
-photo: "projects/planetary-surface-robots/images/Ashten-Akemoto-640x640.jpg"
+photo: "ashten-akemoto.jpg"
 projects:
   - name: "Planetary Surface Robots (RoSE Lab)"
     url: "../../../projects/planetary-surface-robots/"

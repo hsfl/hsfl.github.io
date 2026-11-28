@@ -7,7 +7,7 @@ roles:
   - "Assistant Professor, Hawaiʻi Institute of Geophysics and Planetology (HIGP)"
   - "Aerospace and Mechanical Engineer, Ph.D."
 subtitle: "Director, HSFL; Assistant Researcher, HIGP; Aerospace Engineer"
-photo: "assets/images/Miguel-Nunes-Photo-800x815.jpg"
+photo: "miguel-nunes.jpg"
 figures:
   - src: "assets/miguel-cleanroom.jpg"
     caption: "At the ADCS testbed in the HSFL clean room"

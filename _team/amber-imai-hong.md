@@ -5,7 +5,7 @@ order: 10
 roles:
   - "Former Avionics Engineer and Outreach Specialist; now Aerospace Coordinator for Hawaiʻi"
 subtitle: "Avionics Engineer and Outreach Specialist"
-photo: "assets/images/AImai-640x640.jpg"
+photo: "amber-imai-hong.jpg"
 now_heading: "Where she is now"
 now: "Amber is now the Aerospace Coordinator for the State of Hawaiʻi, working with the Hawaiʻi Technology Development Corporation (HTDC) and the Pacific International Space Center for Exploration Systems (PISCES) to grow Hawaiʻi’s aerospace sector."
 ---

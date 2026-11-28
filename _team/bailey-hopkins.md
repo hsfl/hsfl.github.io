@@ -4,7 +4,7 @@ section: alumni
 order: 90
 roles:
   - "Student Researcher, RoSE Lab"
-photo: "projects/planetary-surface-robots/images/BaileyHopkins-640x640.jpg"
+photo: "bailey-hopkins.jpg"
 projects:
   - name: "Planetary Surface Robots (RoSE Lab)"
     url: "../../../projects/planetary-surface-robots/"

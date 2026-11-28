@@ -4,7 +4,7 @@ section: alumni
 order: 20
 roles:
   - "Avionics Engineer; Graduate student"
-photo: "assets/images/SPOILER_KellyNgo-800x800.jpg"
+photo: "kelly-ngo.jpg"
 research:
   - "Research Topics: I aid in the design, testing, and development of the Artemis CubeSat Kit. My focus is on the avionics systems, specifically the on-board computer (OBC) and electrical power system (EPS). My day-to-day tasks centers around printed circuit board (PCB) hardware design and verification."
   - "Projects: Artemis CubeSat, Project POKE, Project Ke Ao"

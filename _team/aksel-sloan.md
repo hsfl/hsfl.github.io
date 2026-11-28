@@ -4,7 +4,7 @@ section: alumni
 order: 10
 roles:
   - "Communications Engineer; B.S. Applied Physics"
-photo: "assets/images/Aksel-Sloan.jpg"
+photo: "aksel-sloan.jpg"
 research:
   - "Research: Communications systems"
   - "Project: Artemis CubeSat"

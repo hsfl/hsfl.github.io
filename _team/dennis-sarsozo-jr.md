@@ -4,7 +4,7 @@ section: undergraduate-students
 order: 20
 roles:
   - "Computer Engineer, CubeSat Software Engineer Intern"
-photo: "assets/images/dennis.jpg"
+photo: "dennis-sarsozo-jr.jpg"
 projects:
   - name: "C3M"
     url: "../../../projects/c3m/"

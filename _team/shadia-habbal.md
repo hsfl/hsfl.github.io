@@ -5,7 +5,7 @@ order: 60
 roles:
   - "Professor of Astronomy, Institute for Astronomy (IfA), University of Hawaiʻi"
 subtitle: "Professor of Astronomy, Institute for Astronomy (IfA)"
-photo: "about/images/shadia-habbal.jpg"
+photo: "shadia-habbal.jpg"
 projects:
   - name: "WB-57 Solar Eclipse Instruments"
     url: "../../../missions/wb-57/"

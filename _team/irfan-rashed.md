@@ -5,7 +5,7 @@ order: 40
 roles:
   - "Senior Research Associate, Hawaiʻi Institute of Geophysics and Planetology (HIGP)"
 subtitle: "Senior Research Associate, HIGP; Aerospace Engineer"
-photo: "about/images/irfan-rashed-figure.svg"
+photo: "irfan-rashed.svg"
 photo_alt: "Illustration for Irfan Rashed"
 tile_alt: "Illustration for Irfan Rashed"
 research:

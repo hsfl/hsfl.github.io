@@ -4,7 +4,7 @@ section: alumni
 order: 80
 roles:
   - "Student Researcher, RoSE Lab"
-photo: "assets/images/BaylordellosReyes-Cropped.jpg"
+photo: "baylor-de-los-reyes.jpg"
 projects:
   - name: "Planetary Surface Robots (RoSE Lab)"
     url: "../../../projects/planetary-surface-robots/"

@@ -4,7 +4,7 @@ section: graduate-students
 order: 40
 roles:
   - "M.S. student, Electrical & Computer Engineering"
-photo: "assets/images/junjie.png"
+photo: "jun-jie-huang.png"
 projects:
   - name: "C3M"
     url: "../../../projects/c3m/"

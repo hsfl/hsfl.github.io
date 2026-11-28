@@ -4,7 +4,7 @@ section: former-staff
 order: 80
 roles:
   - "Software Mentor, Artemis CubeSat Kit"
-photo: "about/images/kasey-hagi-square.jpg"
+photo: "kasey-hagi.jpg"
 projects:
   - name: "Artemis CubeSat Kit"
     url: "../../../projects/artemis-cubesat-kit/"

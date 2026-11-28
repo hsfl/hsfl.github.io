@@ -4,7 +4,7 @@ section: undergraduate-students
 order: 10
 roles:
   - "Mechanical Engineer, Neutron-2 Systems Engineer"
-photo: "assets/images/unnamed-3.jpg"
+photo: "kenoi-salvador.jpg"
 projects:
   - name: "Neutron-2"
     url: "../../../missions/neutron-2/"

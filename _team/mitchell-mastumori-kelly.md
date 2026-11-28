@@ -4,7 +4,7 @@ section: alumni
 order: 120
 roles:
   - "Software Intern, Artemis CubeSat Kit"
-photo: "assets/images/cropped-cropped-Artemis-Profile-221x300-4.jpg"
+photo: "mitchell-mastumori-kelly.jpg"
 projects:
   - name: "Artemis CubeSat Kit"
     url: "../../../projects/artemis-cubesat-kit/"

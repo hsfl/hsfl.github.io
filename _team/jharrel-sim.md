@@ -4,7 +4,7 @@ section: graduate-students
 order: 50
 roles:
   - "M.S. student; Satellite Avionics Engineer"
-photo: "assets/images/jharrel-e1785795801561.jpg"
+photo: "jharrel-sim.jpg"
 projects:
   - name: "Artemis CubeSat Kit"
     url: "../../../projects/artemis-cubesat-kit/"

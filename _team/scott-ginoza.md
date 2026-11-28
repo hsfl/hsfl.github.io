@@ -4,7 +4,7 @@ section: staff
 order: 20
 roles:
   - "Software Engineer"
-photo: "about/images/scott-ginoza-figure.svg"
+photo: "scott-ginoza.svg"
 photo_alt: "Illustration for Scott Ginoza"
 tile_alt: "Illustration for Scott Ginoza"
 papers:
