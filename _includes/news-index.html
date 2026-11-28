@@ -1,0 +1,9 @@
+{%- comment -%} News page cards, generated from _posts/. The newest post is featured. {%- endcomment -%}
+<div class="hsfl-news">
+<div class="hsfl-news__featured">{% include news-card.html post=site.posts.first featured=true %}</div>
+{%- assign years = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
+<nav class="hsfl-news__years" aria-label="News by year"><span>Browse by year</span>{% for year in years %}<a href="#y{{ year.name }}">{{ year.name }}</a>{% endfor %}</nav>
+{%- for year in years %}
+<section id="y{{ year.name }}" class="hsfl-news__year"><h2>{{ year.name }}</h2><div class="hsfl-news__grid">{% for post in year.items %}{% include news-card.html post=post %}{% endfor %}</div></section>
+{%- endfor %}
+</div>

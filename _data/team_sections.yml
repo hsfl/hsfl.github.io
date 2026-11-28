@@ -1,0 +1,19 @@
+# Team page sections, in display order.
+# id: anchor and the value used in each _team/*.md "section:" field
+
+- id: team
+  title: "Executive team"
+  kicker: "People"
+- id: staff
+  title: "Staff"
+- id: affiliate-faculty
+  title: "Affiliate faculty / PIs"
+- id: graduate-students
+  title: "Graduate students"
+- id: undergraduate-students
+  title: "Undergraduate students"
+- id: former-staff
+  title: "Former staff"
+  extra_class: "hsfl-team-section--alumni"
+- id: alumni
+  title: "Alumni"

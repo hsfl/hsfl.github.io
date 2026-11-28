@@ -1,0 +1,13 @@
+---
+name: "Bret Witt Jr."
+section: alumni
+order: 160
+roles:
+  - "Student Researcher, RoSE Lab"
+photo: "bret-witt-jr.jpg"
+projects:
+  - name: "Planetary Surface Robots (RoSE Lab)"
+    url: "../../../projects/planetary-surface-robots/"
+---
+
+Bret Witt Jr. was a student researcher in the [Robotic Space Exploration (RoSE) Lab](../../../projects/planetary-surface-robots/), led by Dr. Frances Zhu, on the terramechanics system identification project. The team developed a simulation of soft-soil interaction with wheeled rovers and used deep learning with onboard sensor data to estimate soil parameters and their effect on rover mobility during planetary exploration.

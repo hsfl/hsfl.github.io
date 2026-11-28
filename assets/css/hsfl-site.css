@@ -790,7 +790,12 @@ body:not(.home) .panel-row-style[data-stretch-type] {
   content: "";
   position: absolute;
   inset: -20px;
-  background: var(--img) center / cover no-repeat;
+  /* The card sets background-image inline (so relative URLs resolve from the page);
+     the blurred backdrop inherits it. */
+  background-image: inherit;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
   filter: blur(18px) brightness(.75);
   transform: scale(1.1);
 }
